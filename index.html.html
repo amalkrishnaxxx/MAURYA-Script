@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maurya - Building What Comes Next</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0d0d0d;
+            color: #d4d4d4;
+            line-height: 1.8;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(180deg, #0d0d0d 0%, #1a1a1a 100%);
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 900px;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 4rem;
+            font-weight: 300;
+            color: #ffffff;
+            margin-bottom: 3rem;
+            letter-spacing: 12px;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 2rem;
+            font-weight: 300;
+            line-height: 1.3;
+            color: #ffffff;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #888888;
+            max-width: 800px;
+            margin: 0 auto;
+            font-weight: 300;
+        }
+
+        .section {
+            padding: 6rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-alt {
+            background: #161616;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            margin-bottom: 2.5rem;
+            color: #ffffff;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .content-block {
+            margin-bottom: 3rem;
+        }
+
+        .content-block p {
+            font-size: 1.15rem;
+            color: #b0b0b0;
+            line-height: 2;
+            margin-bottom: 1.5rem;
+            font-weight: 300;
+        }
+
+        .emphasis {
+            color: #ffffff;
+            font-weight: 400;
+        }
+
+        .quote {
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #888888;
+            text-align: center;
+            margin: 4rem 0;
+            font-weight: 300;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .feature {
+            padding: 2.5rem 0;
+            border-top: 1px solid #2a2a2a;
+        }
+
+        .feature h3 {
+            color: #ffffff;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            font-weight: 400;
+        }
+
+        .feature p {
+            font-size: 1.05rem;
+            color: #888888;
+            font-weight: 300;
+        }
+
+        .impact-section {
+            text-align: center;
+            padding: 6rem 2rem;
+            background: #0d0d0d;
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .impact-item {
+            padding: 2rem 1rem;
+        }
+
+        .impact-item h4 {
+            font-size: 1.1rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        .impact-item p {
+            font-size: 0.95rem;
+            color: #707070;
+        }
+
+        .closing {
+            text-align: center;
+            padding: 6rem 2rem;
+            background: #161616;
+        }
+
+        .closing h2 {
+            margin-bottom: 2rem;
+        }
+
+        .closing p {
+            font-size: 1.25rem;
+            color: #b0b0b0;
+            max-width: 800px;
+            margin: 1.5rem auto;
+            font-weight: 300;
+            line-height: 2;
+        }
+
+        .closing .final {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-top: 3rem;
+            font-weight: 300;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .logo {
+                font-size: 3rem;
+                letter-spacing: 8px;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .section {
+                padding: 4rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <div class="logo">MAURYA</div>
+            <h1>The world is changing.<br>Not gradually. Not predictably.<br>But fundamentally.</h1>
+            <p>What once guaranteed stability now demands reinvention.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>The Economic Shift</h2>
+        <div class="content-block">
+            <p>For decades, natural resources powered growth, influence, and prosperity. Oil shaped economies. Trade routes defined power. Stability followed predictability.</p>
+            <p>Today, <span class="emphasis">time itself has become the greatest constraint.</span></p>
+            <p>Large-scale infrastructure projects require years. Heavy investments demand long gestation periods. Returns are slow, while risks continue to rise.</p>
+            <p>In uncertain times, speed, adaptability, and scalability are no longer optional. They are essential.</p>
+        </div>
+    </div>
+
+    <div class="section section-alt">
+        <h2>The Limitations of Conventional Solutions</h2>
+        <div class="content-block">
+            <p>Tourism diversification has emerged as a global response. However, traditional tourism models demand massive infrastructure, long development cycles, and sustained capital expenditure.</p>
+            <p>Hotels, mega projects, and permanent structures take time. And time, today, is the most expensive resource.</p>
+            <p><span class="emphasis">The question is no longer whether to diversify, but how efficiently, how quickly, and how sustainably.</span></p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>The Opportunity</h2>
+        <div class="content-block">
+            <p>This is where a new category of opportunity emerges. A sector that is fast to deploy, scalable across regions, experience-driven, globally attractive, low in fixed infrastructure, and high in media, tourism, and engagement value.</p>
+            <p><span class="emphasis">A sector powered by sports, events, mobility, and experiential tourism.</span></p>
+            <p>Motorsports. Off-road racing. Track-based competitions. Adventure-driven competitive formats. Not confined to stadiums. Not dependent on permanent infrastructure.</p>
+            <p>Designed instead for natural terrains, deserts, tracks, and controlled environments—leveraging what the region already possesses.</p>
+        </div>
+    </div>
+
+    <div class="section section-alt">
+        <h2>From Vision to Execution</h2>
+        <div class="content-block">
+            <p>This vision began earlier under the name Al Sindbad. Today, it evolves into something larger, more structured, and more aligned with national and institutional frameworks.</p>
+            <p><span class="emphasis">Maurya is a government-aligned, future-facing sports and events company</span>, built to operate at the intersection of sports and competition, tourism and hospitality, media and broadcasting, brand partnerships, merchandise and licensing, and local employment generation.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Why This Model Works, Especially Now</h2>
+        <div class="content-block">
+            <p>Unlike conventional projects, this model requires significantly lower upfront investment. It can be implemented within months rather than years. It scales across multiple locations and countries. It attracts international participants and spectators. It generates recurring revenue through events, media rights, sponsorships, and tourism.</p>
+            <p><span class="emphasis">It is agile. It is modular. And it is designed for uncertain times.</span></p>
+        </div>
+    </div>
+
+    <div class="impact-section">
+        <h2>Impact on Tourism and Employment</h2>
+        <p style="font-size: 1.2rem; color: #b0b0b0; margin-bottom: 1rem;">Every event becomes a temporary economic ecosystem.</p>
+        <div class="impact-grid">
+            <div class="impact-item">
+                <h4>Air Travel</h4>
+                <p>International connectivity</p>
+            </div>
+            <div class="impact-item">
+                <h4>Local Transport</h4>
+                <p>Mobility infrastructure</p>
+            </div>
+            <div class="impact-item">
+                <h4>Hotels & Restaurants</h4>
+                <p>Hospitality services</p>
+            </div>
+            <div class="impact-item">
+                <h4>Logistics</h4>
+                <p>Event operations</p>
+            </div>
+            <div class="impact-item">
+                <h4>Support Services</h4>
+                <p>Local employment</p>
+            </div>
+        </div>
+        <p class="quote">This is economic circulation, not extraction.</p>
+    </div>
+
+    <div class="section section-alt">
+        <h2>Strategic Value for Oman and the Region</h2>
+        <div class="content-block">
+            <p>For Oman, the UAE, and the wider region, this represents a strong tourism multiplier, enhanced international brand visibility, youth and sports engagement, public-private collaboration opportunities, and alignment with national economic diversification visions.</p>
+            <p><span class="emphasis">Most importantly, it creates a future-ready revenue stream that grows with global interest.</span></p>
+        </div>
+    </div>
+
+    <div class="closing">
+        <h2>The Future</h2>
+        <p>The future will not wait. Those who adapt early will lead. Those who innovate intelligently will endure.</p>
+        <p>Maurya is not just an events company. It is a platform. An ecosystem. A new economic instrument designed for the realities of today and the ambitions of tomorrow.</p>
+        <p class="final">This is not about replacing the past.<br>It is about building what comes next.</p>
+    </div>
+</body>
+</html>
